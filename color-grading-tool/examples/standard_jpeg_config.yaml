@@ -1,0 +1,15 @@
+# Standard JPEG/Rec.709 Configuration Example
+# For regular photos that need color correction
+
+log_format: none
+white_balance_method: auto
+exposure_compensation: 0.0
+auto_exposure: true
+saturation: 1.0
+lut_path: null
+equalize: false
+
+# Notes:
+# - Use 'auto' white balance for mixed lighting
+# - Auto exposure works well for inconsistent exposures
+# - No log conversion needed for standard images

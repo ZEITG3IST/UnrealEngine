@@ -1,0 +1,15 @@
+# Sony S-Log3 Configuration Example
+# For Sony A7S III, FX3, FX6, FX9 cameras shooting in S-Log3
+
+log_format: slog3
+white_balance_method: gray_world
+exposure_compensation: 0.0
+auto_exposure: false
+saturation: 1.2
+lut_path: null  # Add path to your LUT if you have one
+equalize: false
+
+# Notes:
+# - S-Log3 has about 14 stops of dynamic range
+# - Saturation 1.2 compensates for flat log look
+# - Consider using a Sony Rec.709 LUT for final output

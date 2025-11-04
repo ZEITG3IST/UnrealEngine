@@ -1,0 +1,15 @@
+# Canon C-Log Configuration Example
+# For Canon EOS R5, R5C, C70, C300 cameras
+
+log_format: clog3
+white_balance_method: gray_world
+exposure_compensation: 0.0
+auto_exposure: false
+saturation: 1.15
+lut_path: null
+equalize: false
+
+# Notes:
+# - C-Log3 provides the widest dynamic range
+# - Use C-Log for older Canon cameras
+# - White balance is critical with Canon log footage
